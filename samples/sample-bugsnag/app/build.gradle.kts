@@ -48,6 +48,5 @@ android {
 dependencies {
     implementation(project(":shared"))
     implementation(projectLibs.bundles.android)
-    implementation("com.bugsnag:bugsnag-android:5.+")
-    // implementation(projectLibs.bugsnag)
+    implementation(projectLibs.bugsnag.android)
 }

@@ -56,8 +56,3 @@ final class CrashlyticsSink: NSObject, CrashKiOSCrashlyticsSink {
         Crashlytics.crashlytics().setCrashlyticsCollectionEnabled(enabled)
     }
 }
-
-// Private Crashlytics SPI that records a FATAL exception and persists it synchronously.
-// Resolved hard at app link time against the FirebaseCrashlytics binary.
-@_silgen_name("FIRCLSExceptionRecordNSException")
-private func FIRCLSExceptionRecordNSException(_ exception: NSException)

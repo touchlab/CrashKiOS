@@ -1,9 +1,9 @@
 PODS:
-  - Bugsnag (6.27.2)
+  - Bugsnag (6.38.1)
   - shared (0.0.1)
 
 DEPENDENCIES:
-  - Bugsnag
+  - Bugsnag (>= 6.26.2, ~> 6.26)
   - shared (from `../shared`)
 
 SPEC REPOS:
@@ -15,9 +15,9 @@ EXTERNAL SOURCES:
     :path: "../shared"
 
 SPEC CHECKSUMS:
-  Bugsnag: d7b2e5e78eaf66246d635240c61a6c8a18e3922c
+  Bugsnag: 721fddefa84655d06c7ced0e967893dc8914902e
   shared: 0235f9a55259ea208721ea8394d950385abca2ed
 
-PODFILE CHECKSUM: 334109894bf80203c54092dcc680f36bc85b527c
+PODFILE CHECKSUM: 444f1f80015930d86d20e41cee2f950796d9fe50
 
 COCOAPODS: 1.17.0

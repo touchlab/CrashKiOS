@@ -22,7 +22,7 @@ struct ContentView: View {
             Button(action: {
                 self.common.setUserId(identifier: "123")
             }){
-                Text("Set Uset Id").padding()
+                Text("Set User Id").padding()
                 .background(Color.blue)
                 .foregroundColor(.white)
                 .font(.title)
