@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1814D0362C2C8B2A00C93985 /* CrashlyticsCallsActual.kt in Resources */ = {isa = PBXBuildFile; fileRef = 1814D0352C2C8B2A00C93985 /* CrashlyticsCallsActual.kt */; };
 		1814D0382C2C95A400C93985 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 1814D0372C2C95A400C93985 /* FirebaseCrashlytics */; };
 		6381FF9E277D0BE900EF27B0 /* iosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6381FF9D277D0BE900EF27B0 /* iosApp.swift */; };
 		6381FFA0277D0BE900EF27B0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6381FF9F277D0BE900EF27B0 /* ContentView.swift */; };
@@ -19,8 +18,6 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		091D28CBC7DE88C8F19D392C /* Pods_ios.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ios.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		1814D0352C2C8B2A00C93985 /* CrashlyticsCallsActual.kt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = CrashlyticsCallsActual.kt; path = ../../../crashlytics/src/appleMain/kotlin/co/touchlab/crashkios/crashlytics/CrashlyticsCallsActual.kt; sourceTree = "<group>"; };
 		6381FF9A277D0BE900EF27B0 /* ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ios.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		6381FF9D277D0BE900EF27B0 /* iosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iosApp.swift; sourceTree = "<group>"; };
 		6381FF9F277D0BE900EF27B0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -43,21 +40,11 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		49A71BEE2A96A888E85A2092 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				091D28CBC7DE88C8F19D392C /* Pods_ios.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		6381FF91277D0BE900EF27B0 = {
 			isa = PBXGroup;
 			children = (
-				1814D0352C2C8B2A00C93985 /* CrashlyticsCallsActual.kt */,
 				6381FF9C277D0BE900EF27B0 /* ios */,
 				6381FF9B277D0BE900EF27B0 /* Products */,
-				49A71BEE2A96A888E85A2092 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -159,7 +146,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1814D0362C2C8B2A00C93985 /* CrashlyticsCallsActual.kt in Resources */,
 				6381FFA5277D0BEC00EF27B0 /* Preview Assets.xcassets in Resources */,
 				6381FFA2277D0BEC00EF27B0 /* Assets.xcassets in Resources */,
 				A30FA4F028DB17F400E4D5A3 /* GoogleService-Info.plist in Resources */,

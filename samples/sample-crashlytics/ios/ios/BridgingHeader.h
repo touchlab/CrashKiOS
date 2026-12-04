@@ -19,4 +19,9 @@
 - (void)setCollectionEnabled:(BOOL)enabled;
 @end
 
+// Copy of Sources/CrashKiOSCrashlyticsObjC/include/FIRCLSException.h: the private
+// Crashlytics function that records a FATAL exception and persists it synchronously.
+// Resolved at app link time against the FirebaseCrashlytics pod.
+extern void FIRCLSExceptionRecordNSException(NSException * _Nonnull exception);
+
 #endif /* BridgingHeader_h */

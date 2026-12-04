@@ -54,7 +54,7 @@ kotlin {
     cocoapods {
         summary = "Sample for CrashKiOS"
         homepage = "https://www.touchlab.co"
-        ios.deploymentTarget = "14.1"
+        ios.deploymentTarget = "15.0"
         framework {
             export("co.touchlab.crashkios:crashlytics")
             export("co.touchlab.crashkios:core")
